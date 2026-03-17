@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Final Project</title>
+        <style>
+            li{
+                display:list-item;
+            }
+
+            .food-img{
+                width: 250px;
+            }
+
+            .price{
+                font-style: italic;
+                font-weight: bold;
+                font-size: 16px;
+            }
+
+            .pom-section{
+                display: flex;
+                gap: 40px;
+                padding:0;
+                list-style: none;
+            }
+        </style>
+    </head>
+    <body>
+        <header>
+            <img 
+                id="header-img"
+                height="250"
+                width="250"
+                src="https://creator.design/_logos/45/logo-45_09.png"
+                alt="restaurant logo">
+            <h1>Gogo's Cafe</h1>
+            <nav>
+                <ul>
+                    <li><a href="#order-from-section">Order</a></li>
+                    <li><a href="#menu-section">Menu</a></li>
+                    <ul>
+                        <li><a href="#food">Food</a></li>
+                        <li><a href="#drinks">Drinks</a></li>
+                        <li><a href="#dessert">Dessert</a></li>
+                    </ul>
+                </ul>
+            </nav>
+        </header>
+        <br><br>
+        <main>
+            <section id="menu-section">
+                <h2>Menu</h2>
+                <article id="food">
+                    <h2>Food</h2>
+                    <img 
+                        class="food-img" 
+                        src="https://png.pngtree.com/png-vector/20241210/ourmid/pngtree-irresistible-gourmet-chicken-sandwich-with-lettuce-and-onions-png-image_14656599.png"
+                        alt="Grilled chicken sandwich with lettuce and onions in a toasted bun"
+                    >
+                    <h3>Grilled Chicken Sandwich</h3>
+                    <p>A delicious grilled chicken sandwich is stacked with fresh lettuce and sliced onions, all tucked inside a soft toasted bun. It looks juicy and flavorful, similar to gourmet-style sandwiches often topped with crisp vegetables and tender chicken.</p>
+                    <p class="price">$14.95</p>
+                    <br>
+                    <img 
+                        class="food-img"
+                        src="https://png.pngtree.com/png-clipart/20250103/original/pngtree-flavorful-jollof-rice-and-chicken-meal-png-image_19990185.png"
+                        alt="Jollof rice served with grilled chicken on a plate. *Chicken can be change to Fish, Turkey, Beef or Removed upon request."
+                    >
+                    <h3>Jollof Rice with Chicken</h3>
+                    <p>A flavorful serving of jollof rice is paired with a well-seasoned piece of grilled chicken, creating a vibrant and hearty meal. The dish looks rich in color and spices, highlighting its bold and savory taste.<br> 
+                        *<i>Chicken can be changed to fish, turkey, beef, or removed upon request.</i></p>
+                    <p class="price">$18.99</p>
+                    <br>
+                    <img 
+                        clsss="food-img"
+                        src="https://png.pngtree.com/png-vector/20231001/ourmid/pngtree-spaghetti-bolognese-spaghetti-food-catering-fast-food-decorative-pattern-clip-art-png-image_10141556.png"
+                        alt="Plate of spaghetti bolognese with meat sauce."
+                    >
+                    <h3>Spaghetti Bolognese</h3>
+                    <p>A serving of spaghetti is topped with a rich and savory meat sauce, creating a classic and comforting Italian-style dish. The pasta is coated in a thick, flavorful sauce made with ground meat and tomatoes, giving it a hearty and satisfying appearance.</p>
+                    <p class="price">$16.45</p>
+                </article>
+                <br><br>
+                <article id="drinks">
+                    <h2>Drinks</h2>
+                    <img 
+                        class="food-img"
+                        src="https://png.pngtree.com/png-clipart/20250103/original/pngtree-fresh-orange-fruit-juice-clipart-illustration-with-transparent-background-png-image_19988837.png"
+                        alt="Glass of fresh orange juice with orange slices"
+                    >
+                    <h3>Fresh Orange Juice</h3>
+                    <p>A refreshing glass of freshly squeezed orange juice served chilled, offering a sweet and tangy citrus flavor. It’s a perfect drink to energize and complement any meal.</p>
+                    <p class="price">$4.99</p>
+                    <br>
+                    <img 
+                        class="food-img"
+                        src="https://png.pngtree.com/png-clipart/20240312/original/pngtree-ice-coffee-png-image_14570208.png"
+                        alt="Glass of iced coffee with ice cubes"
+                    >
+                    <h3>Iced Coffee</h3>
+                    <p>A chilled glass of iced coffee is filled with ice cubes, creating a smooth and refreshing drink perfect for warm days. The rich coffee blends with the ice to give it a cool, bold, and energizing appearance.</p>
+                    <p class="price">$3.50</p>
+                    <br>
+                    <img 
+                        class="food-img"
+                        src="https://png.pngtree.com/png-vector/20240628/ourmid/pngtree-iced-lemonade-in-a-plastic-cup-with-condensation-droplets-on-it-png-image_12734110.png"
+                        alt="Plastic cup of iced lemonade with condensation and lemon slices"
+                    >
+                    <h3>Lemonade</h3>
+                    <p>A refreshing iced lemonade is served in a clear plastic cup, with visible condensation droplets that highlight its cold temperature. The drink appears crisp and citrusy, making it a perfect choice for a hot day.</p>
+                    <p class="price">$3.80</p>
+                </article>
+                <br><br>
+                <article id="dessert">
+                    <h2>Desserts</h2>
+                    <img 
+                        class="food-img"
+                        src="https://static.vecteezy.com/system/resources/previews/055/451/535/non_2x/delicious-chocolate-cake-slice-with-cream-and-chocolate-shavings-on-transparent-background-pastry-cake-isolated-on-background-free-png.png"
+                        alt="Slice of chocolate cake with cream layers and chocolate shaving"
+                    >
+                    <h3>Chocolate Cake</h3>
+                    <p>A rich slice of chocolate cake is layered with smooth cream and topped with delicate chocolate shavings, giving it an indulgent and elegant appearance. The dessert looks moist and decadent, making it a perfect treat for chocolate lovers.</p>
+                    <p class="price">$8.99</p>
+                    <br>
+                    <img 
+                        class="food-img"
+                        src="https://png.pngtree.com/png-clipart/20241125/original/pngtree-vanilla-ice-cream-free-download-png-image_17297776.png"
+                        alt="Vanilla ice cream scoop in a cone"
+                    >
+                    <h3>Vanilla Ice Cream</h3>
+                    <p>A smooth scoop of vanilla ice cream is served chilled, offering a creamy and refreshing dessert with a rich, sweet flavor. Its light texture and classic taste make it a popular and timeless treat enjoyed on its own or with toppings.</p>
+                    <p class="price">$5.36</p>
+                    <br>
+                    <figure>
+                    <img 
+                        class="food-img"
+                        src="https://png.pngtree.com/png-vector/20240128/ourmid/pngtree-new-york-style-cheesecake-png-image_11510588.png"
+                        alt="Slice of New York style cheesecake on a plate"
+                    >
+                    <img 
+                        class="food-img"
+                        src="https://png.pngtree.com/png-vector/20250218/ourmid/pngtree-delicious-chocolate-cheesecake-png-image_15514570.png"
+                        alt="Chocolate cheesecake topped with rich chocolate sauce"
+                    >
+                    <img 
+                        class="food-img"
+                        src="https://png.pngtree.com/png-vector/20240130/ourmid/pngtree-cheesecake-png-with-ai-generated-png-image_11571900.png"
+                        alt="Classic cheesecake slice with a smooth creamy texture"
+                    >
+                    </figure>
+                    <h3>Cheesecake</h3>
+                    <p>A rich and creamy cheesecake dessert with a smooth texture and a buttery crust, offering a perfectly balanced sweet flavor. It is a classic treat that pairs well with a variety of toppings and makes for a satisfying finish to any meal.</p>
+                    <p class="price">$9.80</p>
+                </article>
+            </section>
+            <br>
+            <section id="order-from-section">
+                <h2>Place Your Order</h2>
+                <form>
+                    <p>Please select and item and the quantity. Thank you</p>
+                    <p><b>Food</b></p>
+                    <ul class="pom-section">
+                        <li>
+                            <input type="checkbox" id="gcs">
+                            <label for="gcs">Grilled Chicken Sandwich</label> 
+                            <br>
+                            <label for="gcs-quantity">Quantity</label>
+                            <input type="number" id="gcs-quantity" min="0" max="10">
+                        </li>
+                        <li>
+                            <input type="checkbox" id="jrc">
+                            <label for="jrc">Jollof Rice with Chicken</label> 
+                            <br>
+                            <label for="jrc-quantity">Quantity</label>
+                            <input type="number" id="jrc-quantity" min="0" max="10">
+                        </li>
+                        <li>
+                            <input type="checkbox" id="spb">
+                            <label for="spb">Spaghetti Bolognese</label> 
+                            <br>
+                            <label for="spb-quantity">Quantity</label>
+                            <input type="number" id="spb-quantity" min="0" max="10">
+                        </li>
+                    </ul>
+                    <p><b>Drinks</b></p>
+                    <ul class="pom-section">
+                        <li>
+                            <input type="checkbox" id="foj">
+                            <label for="foj">Fresh Orange Juice</label> 
+                            <br>
+                            <label for="foj-quantity">Quantity</label>
+                            <input type="number" id="foj-quantity" min="0" max="10">
+                        </li>
+                        <li>
+                            <input type="checkbox" id="icc">
+                            <label for="icc">Iced Coffee</label> 
+                            <br>
+                            <label for="icc-quantity">Quantity</label>
+                            <input type="number" id="icc-quantity" min="0" max="10">
+                        </li>
+                        <li>
+                            <input type="checkbox" id="lem">
+                            <label for="lem">Lemonade</label> 
+                            <br>
+                            <label for="lem-quantity">Quantity</label>
+                            <input type="number" id="lem-quantity" min="0" max="10">
+                        </li>
+                    </ul>
+                    <p><b>Desserts</b></p>
+                    <ul class="pom-section">
+                        <li>
+                            <input type="checkbox" id="chc">
+                            <label for="chc">Chocolate Cake</label> 
+                            <br>
+                            <label for="chc-quantity">Quantity</label>
+                            <input type="number" id="chc-quantity" min="0" max="10">
+                        </li>
+                        <li>
+                            <input type="checkbox" id="vic">
+                            <label for="vic">Vanilla Ice Cream</label> 
+                            <br>
+                            <label for="vic-quantity">Quantity</label>
+                            <input type="number" id="vic-quantity" min="0" max="10">
+                        </li>
+                        <li>
+                            <input type="checkbox" id="csk">
+                            <label for="csk">Cheesecake</label> 
+                            <br>
+                            <label for="csk-quantity">Quantity</label>
+                            <input type="number" id="csk-quantity" min="0" max="10">
+                        </li>
+                    </ul>
+                    <br>
+                    <p>Sides/Addons:</p>
+                    <p>Grilled Chicken Sandwich Remove:</p>
+                    <input type="checkbox">Lettuce<br>
+                    <input type="checkbox">Tomatoes<br>
+                    <input type="checkbox">Onions<br>
+                    <input type="checkbox">Pickles<br>
+                    <input type="checkbox">Mayo<br>
+                    <input type="checkbox">Mustard<br>
+                    <input type="checkbox">Ketchup<br>
+                    <input type="checkbox">Secret Sauce<br>
+                    <input type="checkbox">Buns<br><br>
+                    <p>Jollof Rice with Chicken:</p>
+                    <input type="radio" name="option">None<br>
+                    <input type="radio" name="option">Beef<br>
+                    <input type="radio" name="option">Fish<br>
+                    <input type="radio" name="option">Turkey<br><br>
+                    <p>Fresh Orange Juice Size:</p>
+                    <input type="radio" name="fojs">Small<br>
+                    <input type="radio" name="fojs">Meduim<br>
+                    <input type="radio" name="fojs">Large<br>
+                    <input type="radio" name="fojs">Extra Large<br>
+                    <p>Iced Coffee Size:</p>
+                    <input type="radio" name="iccs">Small<br>
+                    <input type="radio" name="iccs">Meduim<br>
+                    <input type="radio" name="iccs">Large<br>
+                    <input type="radio" name="iccs">Extra Large<br>
+                    <p>Lemonade Size:</p>
+                    <input type="radio" name="lems">Small<br>
+                    <input type="radio" name="lems">Meduim<br>
+                    <input type="radio" name="lems">Large<br>
+                    <input type="radio" name="lems">Extra Large<br><br>
+                    <p>Vanila Ice Cream Toppings and Cup:</p>
+                    <input type="radio" name="container">Cup<br>
+                    <input type="radio" name="container">Cone<br>
+                    <input type="checkbox">Chovolate syrup<br>
+                    <input type="checkbox">Sprinkles<br>
+                    <input type="checkbox">Caramel syrup<br>
+                    <input type="checkbox">Oreos<br>
+                    <p>Cheesecake Type:</p>
+                    <input type="checkbox">Plain<br>
+                    <input type="checkbox">Chovolate topping<br>
+                    <input type="checkbox">Raspberry topping<br><br>
+                    <label for="special-requests">Speacial Request</label><br>
+                    <textarea id="special-requests" maxlength="500" rows="10" cols="50" placeholder="Enter your request"></textarea>
+                    <br><br>
+                    <input type="submit" value="Go To Checkout">
+                </form>
+            </section>
+        </main>
+        <footer>
+            <p>Made with love by NTD22</p>
+        </footer>
+    </body>
+</html>
